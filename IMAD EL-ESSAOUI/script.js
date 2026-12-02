@@ -94,6 +94,7 @@ const TRANSLATIONS = {
     contact_details_heading: 'COORDONNÉES DIRECTES',
     contact_btn_email: 'Envoyer un email',
     contact_btn_wa: 'Discuter sur WhatsApp',
+    dev_by: 'Développé par',
     back_top: 'Haut de page ↑',
   },
   en: {
@@ -191,6 +192,7 @@ const TRANSLATIONS = {
     contact_details_heading: 'DIRECT DETAILS',
     contact_btn_email: 'Send an Email',
     contact_btn_wa: 'Chat on WhatsApp',
+    dev_by: 'Developed by',
     back_top: 'Back to top ↑',
   },
 };

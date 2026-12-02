@@ -1232,6 +1232,18 @@ img {
   color: var(--navy);
 }
 
+.footer-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.footer-credit a {
+  color: var(--navy);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ==================== RESPONSIVE BREAKPOINTS ==================== */
 
 @media (max-width: 1120px) {
