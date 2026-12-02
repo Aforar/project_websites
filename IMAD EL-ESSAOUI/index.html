@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imad El-Essaoui — Portfolio | Assistant Administratif & Commercial</title>
+  <meta
+    name="description"
+    content="Portfolio professionnel d'Imad El-Essaoui — Assistant Administratif & Commercial, Étudiant en 2ème année Comptabilité, Finance & Fiscalité à Agadir, Maroc."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,700&family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Hidden SVG clipPath for the notched twin-arch portrait frame matching 6410060.psd -->
+  <svg width="0" height="0" aria-hidden="true" class="svg-defs">
+    <defs>
+      <clipPath id="notched-portrait-clip" clipPathUnits="objectBoundingBox">
+        <path
+          d="M 0,0 L 1,0 L 1,0.34 C 1,0.44 0.92,0.50 0.82,0.50 C 0.92,0.50 1,0.56 1,0.66 L 1,1 L 0,1 L 0,0.66 C 0,0.56 0.08,0.50 0.18,0.50 C 0.08,0.50 0,0.44 0,0.34 Z"
+        />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Vertical Section Progress Rail (5 Sections) -->
+  <aside class="section-rail" aria-label="Navigation rapide">
+    <button type="button" class="rail-dot active" data-section="0" aria-label="Accueil">
+      <span class="rail-label" data-i18n="nav_home">ACCUEIL</span>
+      <span class="rail-diamond"></span>
+    </button>
+    <button type="button" class="rail-dot" data-section="1" aria-label="À propos">
+      <span class="rail-label" data-i18n="nav_about">À PROPOS</span>
+      <span class="rail-diamond"></span>
+    </button>
+    <button type="button" class="rail-dot" data-section="2" aria-label="Expériences">
+      <span class="rail-label" data-i18n="nav_experience">EXPÉRIENCES</span>
+      <span class="rail-diamond"></span>
+    </button>
+    <button type="button" class="rail-dot" data-section="3" aria-label="Compétences">
+      <span class="rail-label" data-i18n="nav_skills">COMPÉTENCES</span>
+      <span class="rail-diamond"></span>
+    </button>
+    <button type="button" class="rail-dot" data-section="4" aria-label="Contact">
+      <span class="rail-label" data-i18n="nav_contact">CONTACT</span>
+      <span class="rail-diamond"></span>
+    </button>
+  </aside>
+
+  <!-- ==================== HERO POSTER SECTION (PSD LAYOUT) ==================== -->
+  <header id="home" class="hero-poster">
+    <!-- Top Header Row -->
+    <div class="hero-top-bar">
+      <div class="hero-top-left">
+        <a href="#home" class="brand-lockup" aria-label="Imad El-Essaoui Home">
+          <!-- Briefcase Icon matching PSD Logo -->
+          <svg class="brand-icon" viewBox="0 0 36 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 6V4C12 2.89543 12.8954 2 14 2H22C23.1046 2 24 2.89543 24 4V6" stroke="#052747" stroke-width="2.6"/>
+            <rect x="2" y="6" width="32" height="21" rx="2.5" fill="#052747"/>
+            <path d="M2 14.5H34" stroke="#E9E6E8" stroke-width="2"/>
+            <rect x="15.5" y="12.5" width="5" height="4" rx="0.8" fill="#E9E6E8"/>
+          </svg>
+          <span class="brand-name">IMAD EL-ESSAOUI</span>
+        </a>
+
+        <!-- Three rotated diamonds accent -->
+        <div class="diamonds-cluster" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="hero-top-right">
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="#home" data-i18n="nav_home">ACCUEIL</a>
+          <a href="#about" data-i18n="nav_about">À PROPOS</a>
+          <a href="#experience" data-i18n="nav_experience">EXPÉRIENCES</a>
+          <a href="#skills" data-i18n="nav_skills">COMPÉTENCES</a>
+          <a href="#contact" data-i18n="nav_contact">CONTACT</a>
+        </nav>
+
+        <div class="header-controls">
+          <button
+            type="button"
+            id="lang-toggle"
+            class="lang-toggle"
+            aria-label="Changer de langue"
+            title="Switch language FR / EN"
+          >
+            <span class="lang-opt active" data-lang="fr">FR</span>
+            <span class="lang-sep">/</span>
+            <span class="lang-opt" data-lang="en">EN</span>
+          </button>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Menu mobile">
+      <a href="#home" data-i18n="nav_home">ACCUEIL</a>
+      <a href="#about" data-i18n="nav_about">À PROPOS</a>
+      <a href="#experience" data-i18n="nav_experience">EXPÉRIENCES</a>
+      <a href="#skills" data-i18n="nav_skills">COMPÉTENCES</a>
+      <a href="#contact" data-i18n="nav_contact">CONTACT</a>
+    </nav>
+
+    <!-- Main 3-Column Asymmetric Editorial Grid -->
+    <div class="hero-grid">
+      <!-- LEFT COLUMN: Giant Stacked Headline + CTA + Bottom Social Bar -->
+      <div class="hero-left-col">
+        <div class="hero-title-wrap" data-parallax="0.09">
+          <h1 class="hero-headline" data-i18n-html="hero_headline">
+            <span>ASSISTANT</span>
+            <span>ADMIN &amp;</span>
+            <span>COMMERCE</span>
+            <span>FINANCE</span>
+          </h1>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn-primary" data-i18n="hero_cta">Me Contacter</a>
+            <a href="#experience" class="btn-outline" data-i18n="hero_cta_secondary">Voir le Parcours</a>
+          </div>
+        </div>
+
+        <div class="hero-bottom-left">
+          <div class="social-row">
+            <a
+              href="https://wa.me/212693196868"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="WhatsApp +212 693-196868"
+              title="WhatsApp : +212 693-196868"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.03C17.61 16.71 16.43 17.33 15.88 17.41C15.38 17.48 14.74 17.51 14.04 17.29C13.61 17.15 13.06 16.97 12.36 16.67C9.4 15.39 7.47 12.41 7.32 12.21C7.17 12.01 6.12 10.61 6.12 9.16C6.12 7.71 6.88 7 7.15 6.71C7.42 6.41 7.74 6.34 7.94 6.34C8.14 6.34 8.33 6.34 8.5 6.35C8.68 6.36 8.92 6.28 9.16 6.85C9.4 7.44 9.99 8.89 10.06 9.04C10.14 9.19 10.19 9.37 10.09 9.57C9.99 9.77 9.94 9.89 9.79 10.06C9.64 10.23 9.48 10.45 9.35 10.58C9.2 10.73 9.05 10.89 9.22 11.19C9.39 11.49 9.99 12.46 10.87 13.24C12.01 14.25 12.97 14.57 13.27 14.72C13.57 14.87 13.74 14.84 13.91 14.64C14.08 14.44 14.65 13.78 14.85 13.48C15.05 13.18 15.25 13.23 15.52 13.33C15.79 13.43 17.25 14.15 17.55 14.3C17.85 14.45 18.05 14.52 18.12 14.65C18.2 14.77 18.2 15.36 17.85 16.03Z"/>
+              </svg>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/imad-el-essaoui-025845312"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-circle"
+              aria-label="Profil LinkedIn"
+              title="LinkedIn : Imad El-Essaoui"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.21 8.22C14.38 8.22 13.48 9.22 13.02 9.94V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+              </svg>
+            </a>
+
+            <a
+              href="mailto:imadelessaoui1912@gmail.com"
+              class="social-circle"
+              aria-label="Envoyer un e-mail"
+              title="imadelessaoui1912@gmail.com"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z"/>
+              </svg>
+            </a>
+
+            <a
+              href="tel:+212693196868"
+              class="social-circle"
+              aria-label="Appeler +212 693-196868"
+              title="+212 693-196868"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.62 10.79C8.06 13.62 10.38 15.94 13.21 17.38L15.41 15.18C15.69 14.9 16.08 14.82 16.43 14.93C17.55 15.3 18.75 15.5 20 15.5C20.55 15.5 21 15.95 21 16.5V20C21 20.55 20.55 21 20 21C10.61 21 3 13.39 3 4C3 3.45 3.45 3 4 3H7.5C8.05 3 8.5 3.45 8.5 4C8.5 5.25 8.7 6.45 9.07 7.57C9.18 7.92 9.1 8.31 8.82 8.59L6.62 10.79Z"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="diamonds-cluster" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CENTER COLUMN: Notched Portrait Frame matching 6410060.psd -->
+      <div class="hero-center-col">
+        <div class="portrait-frame-outer" data-parallax="-0.09">
+          <div class="portrait-frame-clipped">
+            <!-- Place your photo at assets/portrait.jpg to replace the monogram portrait -->
+            <img
+              id="hero-portrait-img"
+              src="assets/portrait.jpg"
+              alt="Portrait d'Imad El-Essaoui"
+              class="portrait-img"
+              data-parallax-img="0.14"
+              onerror="this.style.display='none'; document.getElementById('portrait-fallback').style.display='flex';"
+            />
+            <div id="portrait-fallback" class="portrait-fallback">
+              <div class="portrait-fallback-grid"></div>
+              <div class="portrait-fallback-content">
+                <span class="portrait-badge">AGADIR · MAROC</span>
+                <div class="portrait-monogram">IE</div>
+                <p class="portrait-caption">IMAD EL-ESSAOUI</p>
+                <p class="portrait-subcaption" data-i18n="portrait_role">Assistant Administratif &amp; Commercial</p>
+                <span class="portrait-hint" data-i18n="portrait_hint">Ajoutez assets/portrait.jpg pour votre photo</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: Sunburst Top Pane + Bio & Fan Bottom Pane -->
+      <div class="hero-right-col">
+        <div class="hero-right-top">
+          <div class="diamonds-cluster center" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            2ÈME ANNÉE COMPTABILITÉ, FINANCE &amp; FISCALITÉ
+          </p>
+
+          <!-- Sunburst geometric box matching 6410060.psd -->
+          <div class="sunburst-box" data-parallax="0.08" aria-hidden="true">
+            <svg viewBox="0 0 420 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="2" width="416" height="112" stroke="#052747" stroke-width="3"/>
+              <!-- Radial lines emerging from bottom center (210, 114) -->
+              <path d="M210 114 Q 110 82 2 76" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 120 62 2 42" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 140 42 2 6" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 165 44 108 2" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 190 50 170 2" stroke="#052747" stroke-width="2"/>
+              <line x1="210" y1="114" x2="210" y2="2" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 230 50 250 2" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 255 44 312 2" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 280 42 418 6" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 300 62 418 42" stroke="#052747" stroke-width="2"/>
+              <path d="M210 114 Q 310 82 418 76" stroke="#052747" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="hero-right-bottom">
+          <div class="hero-date-heading" data-i18n="hero_period">EXPÉRIENCE 2024 – 2026</div>
+          <p class="hero-bio" data-i18n="hero_bio">
+            Titulaire d’un Diplôme de Technicien Assistant Administratif (option Commerce), avec une solide expérience en relation client, vente, téléprospection et gestion de stock.
+          </p>
+
+          <div class="hero-office-row">
+            <address class="hero-location" data-i18n-html="hero_location">
+              <span>Basé à</span>
+              <strong>Agadir, Maroc</strong>
+              <strong>Permis B · Disponible</strong>
+            </address>
+
+            <!-- Geometric fan/shell emblem matching 6410060.psd -->
+            <div class="fan-box" data-parallax="-0.07" aria-hidden="true">
+              <svg viewBox="0 0 180 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="2" y="2" width="176" height="116" stroke="#052747" stroke-width="3"/>
+                <circle cx="90" cy="86" r="10" fill="#052747"/>
+                <!-- 5 radial petals + inner loops -->
+                <path d="M90 86 C60 88 26 94 24 78 C22 62 56 66 90 86Z" stroke="#052747" stroke-width="2.6"/>
+                <path d="M90 86 C64 84 42 86 42 76 C42 68 62 72 90 86Z" stroke="#052747" stroke-width="2"/>
+                <path d="M90 86 C56 64 34 38 48 28 C62 18 78 52 90 86Z" stroke="#052747" stroke-width="2.6"/>
+                <path d="M90 86 C66 64 52 46 60 40 C68 34 78 56 90 86Z" stroke="#052747" stroke-width="2"/>
+                <path d="M90 86 C72 48 76 14 90 14 C104 14 108 48 90 86Z" stroke="#052747" stroke-width="2.6"/>
+                <path d="M90 86 C80 56 82 32 90 32 C98 32 100 56 90 86Z" stroke="#052747" stroke-width="2"/>
+                <path d="M90 86 C102 52 118 18 132 28 C146 38 124 64 90 86Z" stroke="#052747" stroke-width="2.6"/>
+                <path d="M90 86 C102 56 112 34 120 40 C128 46 114 64 90 86Z" stroke="#052747" stroke-width="2"/>
+                <path d="M90 86 C124 66 158 62 156 78 C154 94 120 88 90 86Z" stroke="#052747" stroke-width="2.6"/>
+                <path d="M90 86 C118 72 138 68 138 76 C138 86 116 84 90 86Z" stroke="#052747" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== SECTION 01: À PROPOS & LANGUES ==================== -->
+  <section id="about" class="grid-section">
+    <div class="section-header-bar">
+      <div class="section-index" data-parallax-x="0.04">01 / <span data-i18n="about_kicker">PROFIL</span></div>
+      <div class="diamonds-cluster" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="two-col-grid">
+      <div class="grid-cell" data-reveal>
+        <h2 class="section-heading" data-parallax="0.05" data-i18n="about_heading">À PROPOS DE MOI</h2>
+        <p class="lead-text" data-i18n="about_p1">
+          Jeune professionnel polyvalent basé à Agadir, actuellement étudiant en 2ème année de Comptabilité, Finance &amp; Fiscalité, et titulaire d’un Diplôme de Technicien Assistant Administratif, option Commerce.
+        </p>
+        <p class="body-text" data-i18n="about_p2">
+          Fort d’expériences concrètes en grande distribution (Decathlon Agadir), en téléprospection et relation client (Learning Coach) ainsi qu’en gestion des stocks, j’allie rigueur administrative, sens commercial et maîtrise des outils de gestion (Sage, Sphinx, Excel).
+        </p>
+
+        <div class="stats-strip" data-parallax="-0.04">
+          <div class="stat-item">
+            <span class="stat-num">4+</span>
+            <span class="stat-label" data-i18n="stat_exp">Expériences clés</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">5</span>
+            <span class="stat-label" data-i18n="stat_edu">Diplômes &amp; Certificats</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">B</span>
+            <span class="stat-label" data-i18n="stat_permis">Permis de conduire</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-cell border-left" data-reveal>
+        <h3 class="sub-heading" data-i18n="lang_heading">LANGUES</h3>
+        <div class="lang-list" data-parallax="0.04">
+          <div class="lang-row">
+            <div class="lang-meta">
+              <strong data-i18n="lang_ar">Arabe</strong>
+              <span data-i18n="lang_ar_lvl">Langue maternelle</span>
+            </div>
+            <div class="level-bars" aria-label="Niveau 5 sur 5">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span>
+            </div>
+          </div>
+
+          <div class="lang-row">
+            <div class="lang-meta">
+              <strong data-i18n="lang_fr">Français</strong>
+              <span data-i18n="lang_fr_lvl">Niveau intermédiaire</span>
+            </div>
+            <div class="level-bars" aria-label="Niveau 3 sur 5">
+              <span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="lang-row">
+            <div class="lang-meta">
+              <strong data-i18n="lang_en">Anglais</strong>
+              <span data-i18n="lang_en_lvl">Niveau débutant</span>
+            </div>
+            <div class="level-bars" aria-label="Niveau 2 sur 5">
+              <span class="filled"></span><span class="filled"></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-heading mt-lg" data-i18n="qualities_heading">QUALITÉS PERSONNELLES</h3>
+        <div class="tag-cloud">
+          <span class="tag-pill" data-i18n="q_1">Esprit d’initiative</span>
+          <span class="tag-pill" data-i18n="q_2">Sérieux</span>
+          <span class="tag-pill" data-i18n="q_3">Sens de l’organisation</span>
+          <span class="tag-pill" data-i18n="q_4">Dynamisme</span>
+          <span class="tag-pill" data-i18n="q_5">Esprit d’équipe</span>
+          <span class="tag-pill" data-i18n="q_6">Responsable</span>
+          <span class="tag-pill" data-i18n="q_7">Ambitieux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 02: EXPÉRIENCES PROFESSIONNELLES ==================== -->
+  <section id="experience" class="grid-section">
+    <div class="section-header-bar">
+      <div class="section-index" data-parallax-x="0.04">02 / <span data-i18n="exp_kicker">PARCOURS</span></div>
+      <div class="diamonds-cluster" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="section-intro-row">
+      <h2 class="section-heading" data-parallax="0.05" data-i18n="exp_heading">EXPÉRIENCES PROFESSIONNELLES</h2>
+      <div class="filter-pills" role="group" aria-label="Filtrer les expériences">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">Tout</button>
+        <button type="button" class="filter-btn" data-filter="commerce" data-i18n="filter_commerce">Commerce &amp; Vente</button>
+        <button type="button" class="filter-btn" data-filter="gestion" data-i18n="filter_gestion">Gestion &amp; Stock</button>
+      </div>
+    </div>
+
+    <div class="exp-grid">
+      <article class="exp-card" data-category="gestion" data-parallax="0.03" data-reveal>
+        <div class="exp-date" data-i18n="exp1_date">SEPTEMBRE 2026 – EN COURS</div>
+        <h3 class="exp-role" data-i18n="exp1_role">Gestion de stock</h3>
+        <div class="exp-org" data-i18n="exp1_org">Restaurant · Agadir</div>
+        <ul class="exp-bullets">
+          <li data-i18n="exp1_b1">Participation au suivi quotidien des stocks et à l’organisation des produits.</li>
+          <li data-i18n="exp1_b2">Contrôle rigoureux des entrées et sorties et rangement optimal du stock.</li>
+        </ul>
+      </article>
+
+      <article class="exp-card" data-category="commerce" data-parallax="-0.03" data-reveal>
+        <div class="exp-date" data-i18n="exp2_date">SEPTEMBRE 2024 – NOVEMBRE 2025</div>
+        <h3 class="exp-role" data-i18n="exp2_role">Consultant – Learning Coach</h3>
+        <div class="exp-org" data-i18n="exp2_org">Relation Client &amp; Téléprospection</div>
+        <ul class="exp-bullets">
+          <li data-i18n="exp2_b1">Réalisation d’appels téléphoniques pour présenter les services, confirmer et fixer des rendez-vous.</li>
+          <li data-i18n="exp2_b2">Prise de contact avec les prospects, suivi des échanges et maintien d’une communication régulière.</li>
+        </ul>
+      </article>
+
+      <article class="exp-card" data-category="commerce gestion" data-parallax="0.03" data-reveal>
+        <div class="exp-date" data-i18n="exp3_date">AOÛT – NOVEMBRE 2024</div>
+        <h3 class="exp-role" data-i18n="exp3_role">Agent Commercial &amp; Caissier</h3>
+        <div class="exp-org">Decathlon Agadir</div>
+        <ul class="exp-bullets">
+          <li data-i18n="exp3_b1">Gestion de la caisse et suivi précis des transactions financières.</li>
+          <li data-i18n="exp3_b2">Accueil, conseil, prise en charge des appels clients et traitement des réclamations.</li>
+          <li data-i18n="exp3_b3">Fidélisation et transformation des prospects en clients réguliers.</li>
+        </ul>
+      </article>
+
+      <article class="exp-card" data-category="commerce gestion" data-parallax="-0.03" data-reveal>
+        <div class="exp-date" data-i18n="exp4_date">JUILLET 2024</div>
+        <h3 class="exp-role" data-i18n="exp4_role">Stage – Service Commercial</h3>
+        <div class="exp-org">Decathlon Agadir</div>
+        <ul class="exp-bullets">
+          <li data-i18n="exp4_b1">Accueil et accompagnement des clients en magasin, présentation et vente des produits.</li>
+          <li data-i18n="exp4_b2">Gestion du réapprovisionnement, réalisation de l’inventaire et merchandising (facing).</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 03: COMPÉTENCES, OUTILS & FORMATION ==================== -->
+  <section id="skills" class="grid-section">
+    <div class="section-header-bar">
+      <div class="section-index" data-parallax-x="0.04">03 / <span data-i18n="skills_kicker">SAVOIR-FAIRE &amp; FORMATION</span></div>
+      <div class="diamonds-cluster" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="three-col-grid">
+      <!-- Compétences Clés -->
+      <div class="grid-cell" data-reveal>
+        <h2 class="sub-heading-lg" data-parallax="0.04" data-i18n="skills_heading">COMPÉTENCES CLÉS</h2>
+        <ul class="clean-list">
+          <li data-i18n="sk_1">Gestion administrative et suivi de dossiers</li>
+          <li data-i18n="sk_2">Gestion de stock, inventaire et suivi des mouvements</li>
+          <li data-i18n="sk_3">Techniques de vente, négociation et argumentaire commercial</li>
+          <li data-i18n="sk_4">Téléprospection et communication téléphonique</li>
+          <li data-i18n="sk_5">Gestion de la relation client &amp; traitement des objections</li>
+          <li data-i18n="sk_6">Gestion de caisse et merchandising (facing)</li>
+        </ul>
+      </div>
+
+      <!-- Outils Informatiques -->
+      <div class="grid-cell border-left" data-reveal>
+        <h2 class="sub-heading-lg" data-parallax="-0.04" data-i18n="tools_heading">OUTILS INFORMATIQUES</h2>
+        <div class="tools-grid" data-parallax="0.03">
+          <div class="tool-card">
+            <span class="tool-name">SAGE</span>
+            <span class="tool-desc" data-i18n="tool_sage">Gestion comptable &amp; commerciale</span>
+          </div>
+          <div class="tool-card">
+            <span class="tool-name">SPHINX</span>
+            <span class="tool-desc" data-i18n="tool_sphinx">Enquêtes &amp; analyse de données</span>
+          </div>
+          <div class="tool-card">
+            <span class="tool-name">EXCEL</span>
+            <span class="tool-desc" data-i18n="tool_excel">Tableaux, suivi &amp; calculs</span>
+          </div>
+          <div class="tool-card">
+            <span class="tool-name">WORD &amp; PPT</span>
+            <span class="tool-desc" data-i18n="tool_office">Rédaction &amp; présentations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formation -->
+      <div class="grid-cell border-left" data-reveal>
+        <h2 class="sub-heading-lg" data-parallax="0.04" data-i18n="edu_heading">FORMATION</h2>
+        <div class="edu-timeline" data-parallax="-0.03">
+          <div class="edu-item">
+            <span class="edu-year">2026–2027</span>
+            <strong data-i18n="edu_1">2ème année — Comptabilité, Finance &amp; Fiscalité</strong>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2024–2025</span>
+            <strong data-i18n="edu_2">Baccalauréat en Sciences Économiques</strong>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2022–2025</span>
+            <strong data-i18n="edu_3">Diplôme de Technicien Assistant Administratif, option Commerce</strong>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2024–2025</span>
+            <strong data-i18n="edu_4">Certificat de formation en Téléprospection</strong>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2023–2024</span>
+            <strong data-i18n="edu_5">Certificat qualifiant — Programme d’Innovation Entrepreneuriale</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SECTION 04: CONTACT ==================== -->
+  <section id="contact" class="grid-section contact-section">
+    <div class="section-header-bar">
+      <div class="section-index" data-parallax-x="0.04">04 / <span data-i18n="contact_kicker">PRISE DE CONTACT</span></div>
+      <div class="diamonds-cluster" aria-hidden="true"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="two-col-grid">
+      <div class="grid-cell" data-reveal>
+        <h2 class="section-heading" data-parallax="0.05" data-i18n="contact_heading">TRAVAILLONS ENSEMBLE</h2>
+        <p class="body-text" data-i18n="contact_intro">
+          Disponible pour des opportunités en assistance administrative, gestion commerciale, relation client, comptabilité ou gestion de stock à Agadir et environs.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="mailto:imadelessaoui1912@gmail.com" class="btn-primary" data-i18n="contact_btn_email">Envoyer un email</a>
+          <a href="https://wa.me/212693196868" target="_blank" rel="noopener noreferrer" class="btn-outline" data-i18n="contact_btn_wa">Discuter sur WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="grid-cell border-left" data-reveal>
+        <h3 class="sub-heading" data-i18n="contact_details_heading">COORDONNÉES DIRECTES</h3>
+        <div class="contact-cards" data-parallax="-0.04">
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="lbl_phone">Téléphone / WhatsApp</span>
+            <div class="contact-val-row">
+              <a href="tel:+212693196868">+212 693-196868</a>
+              <button type="button" class="copy-btn" data-copy="+212 693-196868" data-i18n="btn_copy">Copier</button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <div class="contact-val-row">
+              <a href="mailto:imadelessaoui1912@gmail.com">imadelessaoui1912@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="imadelessaoui1912@gmail.com" data-i18n="btn_copy">Copier</button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">LinkedIn</span>
+            <div class="contact-val-row">
+              <a href="https://www.linkedin.com/in/imad-el-essaoui-025845312" target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/imad-el-essaoui-025845312
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label" data-i18n="lbl_location">Localisation</span>
+            <div class="contact-val-row">
+              <span data-i18n="val_location">Agadir, Maroc · Permis B</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>© <span id="year">2026</span> IMAD EL-ESSAOUI — AGADIR, MAROC</span>
+        <div class="diamonds-cluster" aria-hidden="true"><span></span><span></span><span></span></div>
+        <a href="#home" data-i18n="back_top">Haut de page ↑</a>
+      </div>
+    </footer>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
